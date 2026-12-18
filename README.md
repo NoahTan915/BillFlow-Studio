@@ -1,7 +1,7 @@
 # 🚀⚡️🧑‍💻 Dashboard SAAS template Typescript/Next.js/NextAuth.js/Prisma/Stripe/Tailwindcss/Mysql_
 
 _My template to quickstart a SAAS project_
-
+ 
 > Stop losing time implementing authentication and payment over and over again.  
 > Focus on what brings value to your## Features
 > Already have access to authentication and dashboard
